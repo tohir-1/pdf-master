@@ -1,0 +1,1 @@
+window.PM_CONFIG={"email": "", "telegram": "https://t.me/TohirTarilov", "note": "", "off": [], "admin": {"user": "admin", "salt": "d3b639c2f6be1fd839561eb93d4039ce", "hash": "bb6d67079b7ae1b6dfc23f14e3792ab5e6f3160a0b57a6ae59af0b544cbe2e2a"}};
